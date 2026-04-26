@@ -1,0 +1,11 @@
+{
+  "id": "NextMonsterIntent",
+  "name": "Next Monster Intent",
+  "author": "toonly",
+  "description": "Shows a local-only prediction of each monster's next intent beside the current vanilla intent.",
+  "version": "0.1.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
